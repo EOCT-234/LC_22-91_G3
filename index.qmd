@@ -1,0 +1,47 @@
+---
+title: "LC_22-91_G3"
+format:
+  html:
+    mainfont: Tinos
+    title-block-banner: false
+    toc: false
+    number-sections: false
+---
+
+## Escuela profesional:
+
+Ingeniería agrónoma
+
+## Curso:
+
+Cultivos Tropicales
+
+## Ciclo:
+
+IX
+
+## Docente:
+
+Vasquez Garcia, Jheiner
+
+## Integrantes:
+
+Luis Miguel Maicelo Villanueva
+
+Jhonatan Olascuaga Villalobos
+
+Ivan Ramos Briceño
+
+Jhener Ivan Visalot Chappa
+
+Andi Toro Rivera
+
+## Variedad:
+
+LC 22-91
+
+## Datos de colecta:
+
+## Descripción de la variedad:
+
+Variedad adaptada a condiciones de altura moderada. Destaca por su resistencia al acame y buena extracción de jugo. Posee una pilosidad moderada en las vainas.
